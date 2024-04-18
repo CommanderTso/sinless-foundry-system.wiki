@@ -49,7 +49,7 @@ sinless-foundry-system # cloned from remote
 
     ```
     cd foundry
-    wget <your timed download link here>
+    wget -O foundryvtt.zip "PASTED-URL-FROM-FOUNDRY-WEBSITE-HERE"
     unzip FoundryVTT-11.315.zip -d 11.315
     ```
 6) Create a bash script in `foundry` called `start_current.sh` (or whatever you like) to start up your Foundry server locally. Don't forget to `chmod +x` if needed to make it executable. Script contents:
