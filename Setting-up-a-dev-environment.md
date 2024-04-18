@@ -38,9 +38,8 @@ sinless-foundry-system # cloned from repo
 2) Create foundry directory structure
 
     ```
-    mkdir foundry
-    mkdir foundry/11.315
-    mkdir server_data
+    mkdir -p foundry/11.315
+    mkdir -p server_data/v11
     ```
 3) Install a Node manager if you need one. [fnm](https://github.com/Schniz/fnm/tree/master) is a  great candidate (make sure you do the step to add it to your shell's rc file and source that).
 
@@ -50,8 +49,8 @@ sinless-foundry-system # cloned from repo
 
     ```
     cd foundry
-    wget <your timed download link here
-    unzip FoundryVTT-11.315.zip
+    wget <your timed download link here>
+    unzip FoundryVTT-11.315.zip -d 11.315
     ```
 6) Create a bash script in `foundry` called `start_current.sh` (or whatever you like) to start up your Foundry server locally. Don't forget to `chmod +x` if needed to make it executable. Script contents:
 
@@ -61,7 +60,7 @@ sinless-foundry-system # cloned from repo
     /opt/homebrew/bin/fnm use v20.12.1
     node <your_root_project_directory>/foundry/11.315/resources/app/main.js --dataPath=<your_root_project_directory>/projects/foundry/server_data/v11/data
     ```
-7) Start up Foundry with your bash script so it will initialize the data directories, then shut it down.
+7) Start up Foundry with your bash script so it will initialize the data directories, then shut it down. On a Mac, you may need to allow the process in the Security settings; you'll get a popup if you need to do that.
 
 8) Symlink in the Sinless system module directory:
 
@@ -69,3 +68,5 @@ sinless-foundry-system # cloned from repo
     cd <your_root_project_directory>/foundry/server_data/v11/data/Data/systems`
     ln -s <your_root_project_directory>/sinless-foundry-system
     ```
+
+9) You should be all set! Running `start_current.sh` should bring up Foundry on `localhost:30000`, and the Sinless system module should be present in the Systems tab.
