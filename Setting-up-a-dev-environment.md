@@ -45,7 +45,7 @@ sinless-foundry-system # cloned from repo
 
 4) Install Node with `fnm install v20.12.1`
 
-5) Install Foundry by getting a [timed download link for the NodeJS Foundry package](https://foundryvtt.com/community/commandertso/licenses). Install with:
+5) Install Foundry by getting a timed download link for the NodeJS Foundry package. You can get this link from the Download Software page at https://foundryvtt.com/. Install with:
 
     ```
     cd foundry
