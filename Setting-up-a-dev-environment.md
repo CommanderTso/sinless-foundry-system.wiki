@@ -24,7 +24,7 @@ foundry
 ├── server_data
 │   └── v11 # can be multiple directories with foundry data at this level, if needed
 └── start_current.sh
-sinless-foundry-system # cloned from repo
+sinless-foundry-system # cloned from remote
 ├── CHANGELOG.md
 ├── LICENSE.txt
 ├── README.md
